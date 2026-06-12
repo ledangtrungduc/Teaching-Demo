@@ -1,0 +1,337 @@
+\documentclass[11pt, aspectratio=169, xcolor=table]{beamer}
+% Cài đặt giao diện (Theme)
+\usetheme{Madrid}
+\usecolortheme{default}
+
+% Cài đặt ngôn ngữ và font chữ
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{xcolor}
+
+% Cài đặt giãn dòng tự động cho itemize
+\usepackage{enumitem}
+\setitemize{itemsep=4pt}
+
+% ---------------------------------------------------
+% Thông tin trang bìa (Teaching Materials)
+% ---------------------------------------------------
+\title[FDI and Economic Growth]{The Role of Foreign Direct Investment in Economic Growth in Vietnam}
+\subtitle{An Econometric Perspective \\ \vspace{0.2cm} \small{\textit{Lecture Materials}}}
+\author[Duc Le, MSc]{Duc Le, MSc}
+\institute[BBS - EIU]{
+    Becamex Business School \\
+    Eastern International University (EIU)
+}
+\date{June 11, 2026}
+
+\begin{document}
+
+% --- Slide 1: Title Slide ---
+\begin{frame}
+    \titlepage
+\end{frame}
+
+% --- Slide 2: Context & Problem Statement ---
+\begin{frame}{Context \& Problem Statement}
+    \framesubtitle{FDI in Vietnam: A Shifting Paradigm}
+    
+    \small % Thu nhỏ cỡ chữ của riêng slide này để không bị tràn viền
+    \begin{itemize}
+        \item \textbf{Resilient Capital Inflows:} Realized FDI reached a new record of \textbf{\$27.62 billion} in 2025, a 9.0\% increase year-on-year (Data: GSO, 2025).
+        
+        \vspace{0.15cm} % Đã giảm khoảng cách
+        \item \textbf{The Deepening Paradox:}
+        \begin{itemize}
+            \item Continues to account for $\sim$ \textbf{20\%} of total GDP.
+            \item The FDI sector now drives a staggering \textbf{77.3\%} of total export turnover (\$367.09 billion).
+            \item FDI generated a trade surplus of \textbf{\$49.46 billion}, single-handedly keeping the national trade balance in surplus.
+        \end{itemize}
+        
+        \vspace{0.15cm}
+        \item \textbf{The Game Changer:} The implementation of the \textbf{Global Minimum Tax (15\%)} means tax holidays are no longer the primary magnet. The focus shifts strictly to productivity and infrastructure.
+        
+        \vspace{0.15cm}
+        \item \textbf{Research Question:} Is this growth engine a core sustainable force, or simply "borrowed momentum"?
+    \end{itemize}
+\end{frame}
+
+% --- Slide 3: Analytical Framework ---
+% --- Slide 3: Analytical Framework ---
+\begin{frame}{Analytical Framework}
+    \framesubtitle{The Extended Cobb-Douglas Model (following Hao, 2023)}
+    
+    \textbf{1. The Foundational Production Function}
+    \begin{equation*}
+        Y = A \cdot K^\alpha \cdot L^\beta
+    \end{equation*}
+    \vspace{-0.4cm}
+    \begin{center}
+        \footnotesize \textit{(Where $A$ = Total Factor Productivity)}
+    \end{center}
+    
+    \vspace{0.1cm}
+    \textbf{2. The Extended Framework} \\
+    \small Integrating Endogenous Growth Theory, productivity ($A$) is mathematically modeled as a function of FDI and Trade Openness (TO):
+    \begin{equation*}
+        Y_t = \left( e^{\beta_0} \cdot FDI_t^{\beta_1} \cdot TO_t^{\beta_4} \right) \cdot K_t^\alpha \cdot L_t^\beta
+    \end{equation*}
+    
+    \vspace{0.1cm}
+    \textbf{3. Log-Linearized Empirical Model} \\
+    \small Taking the natural logarithm ($\ln$) creates our testable equation:
+    \begin{equation*}
+        \ln(GDP_t) = \beta_0 + \beta_1 \ln(FDI_t) + \alpha \ln(K_t) + \beta \ln(L_t) + \beta_4 \ln(TO_t) + \epsilon_t
+    \end{equation*}
+    
+    \vspace{0.1cm}
+    \begin{center}
+        \textcolor{blue!80!black}{\textbf{Core Focus: Coefficient $\beta_1$}}
+    \end{center}
+\end{frame}
+
+% --- Slide 4: The Econometric Approach ---
+\begin{frame}{The Econometric Approach}
+    \framesubtitle{Moving Beyond Descriptive Statistics}
+    
+    \begin{block}{1. The Essence of Econometrics}
+        \begin{itemize}
+            \item The intersection of three disciplines: \textbf{Economic Theory}, \textbf{Mathematics}, and \textbf{Statistics/Data}.
+            \item Mission: Transforming qualitative economic theories into measurable, quantitative models.
+        \end{itemize}
+    \end{block}
+    
+    \vfill
+    \textbf{2. Three Advantages over Descriptive Statistics:}
+    \begin{itemize}
+        \item \textbf{From Correlation to Causation:} It doesn't just show variables moving together; it answers: \textit{"Does FDI drive growth, or does economic growth attract FDI?"}
+        \item \textbf{Precise Quantification:} Calculates the exact magnitude: \textit{"If FDI increases by 1\%, by what exact percentage does GDP change?"} (via the $\beta$ coefficient).
+        \item \textbf{Isolating Variables (Ceteris Paribus):} Isolates FDI, cleanly separating its impact from other concurrent factors (e.g., inflation or domestic capital).
+    \end{itemize}
+\end{frame}
+
+% --- Slide 5: The Econometric Toolkit ---
+\begin{frame}{The Econometric Toolkit}
+    \framesubtitle{Comparing the Models}
+    
+    \begin{table}
+        \centering
+        \renewcommand{\arraystretch}{1.8} % Tăng khoảng cách giữa các hàng cho thoáng
+        \footnotesize % Thu nhỏ chữ để vừa vặn khung hình
+        \begin{tabular}{p{2.5cm} p{4.5cm} p{3.5cm}}
+            \hline
+            \textbf{\textcolor{blue!80!black}{Model \& Role}} & \textbf{\textcolor{blue!80!black}{Core Function}} & \textbf{\textcolor{blue!80!black}{Key Advantage}} \\
+            \hline
+            \textbf{ARDL} \newline \textit{} & 
+            Separates short-run dynamic shocks from long-run equilibrium trends. & 
+            Works reliably with mixed stationarity I(0) \& I(1) and small samples. \\
+            \hline
+            \textbf{NARDL} \newline \textit{} & 
+            Decomposes variables into positive (+) and negative (-) fluctuations. & 
+            Captures asymmetric real-world trade-offs (e.g., pollution effects). \\
+            \hline
+            \textbf{VAR} \newline \textit{} & 
+            Treats all variables as endogenous (simultaneously interacting). & 
+            Maps dynamic interactions without predefined causality. \\
+            \hline
+        \end{tabular}
+    \end{table}
+\end{frame}
+
+% --- Slide 5b: Empirical Data & Sources ---
+\begin{frame}{Empirical Data \& Sources}
+    \framesubtitle{Building Robust Foundations}
+    
+    \begin{table}
+        \centering
+        \renewcommand{\arraystretch}{1.8} % Tăng khoảng cách dòng để bảng thoáng hơn
+        \footnotesize % Chữ nhỏ gọn, chuyên nghiệp
+        \begin{tabular}{p{3cm} p{3.5cm} p{4.5cm}}
+            \hline
+            \textbf{\textcolor{blue!80!black}{Model / Study}} & \textbf{\textcolor{blue!80!black}{Timeframe}} & \textbf{\textcolor{blue!80!black}{Data Sources}} \\
+            \hline
+            \textbf{ARDL} \newline \textit{(Asada, 2020)} & 
+            1990 -- 2017 \newline (Annual Time-Series) & 
+            Asian Productivity Organization (APO), UNCTAD, and RIETI (Japan). \\
+            \hline
+            \textbf{VAR} \newline \textit{(Tien et al., 2025)} & 
+            1993 -- 2022 \newline (Annual Time-Series) & 
+            World Bank (WB) and State Bank of Vietnam (SBV). \\
+            \hline
+            \textbf{NARDL} \newline \textit{(Le et al., 2022)} & 
+            1986 -- 2020 \newline (35 Years Post-Doi Moi) & 
+            World Development Indicators (WDI) by the World Bank. \\
+            \hline
+        \end{tabular}
+    \end{table}
+\end{frame}
+
+% --- Slide 6: Empirical Evidence I - ARDL ---
+\begin{frame}{Empirical Evidence I: ARDL \& Long-run Equilibrium}
+    \textbf{Context:} Measuring FDI's impact on Labor Productivity (LP) (Asada, 2020).
+    
+    \vspace{0.15cm}
+    \textbf{The Estimated Error Correction Model (ECM):}
+    \begin{block}{}
+        \vspace{-0.2cm} 
+        \[ \Delta \ln LP_t = \dots \mathbf{- 0.7565^{***}} (ECT_{t-1}) + \mathbf{0.0846^{***}} \ln FDI_t + \dots \]
+    \end{block}
+    
+    \vfill
+    \textbf{How to read the math:}
+    \small
+    \begin{itemize}
+        \item \textbf{$+0.0846^{***}$ (Long-run multiplier):} A 1\% increase in FDI structurally boosts labor productivity by $\sim$0.08\% in the long term.
+        \item \textbf{$-0.7565^{***}$ (Speed of Adjustment):} The negative sign and high significance prove that after a short-term economic shock, the system automatically corrects $\sim$75.6\% of the deviation within a single year to return to balance.
+    \end{itemize}
+\end{frame}
+
+% --- Slide 7: Empirical Evidence II - VAR ---
+\begin{frame}{Empirical Evidence II: VAR \& The Short-run Disconnect}
+    \textbf{Context:} Dynamic interactions (2-year lag) between FDI, Exports, and GDP (Tien et al., 2025).
+    
+    \vspace{0.15cm}
+    \textbf{The Estimated GDP Equation:}
+    \begin{block}{}
+        \vspace{-0.2cm}
+        \[ \ln GDP_t = 2.7094 + \mathbf{0.0323} \ln FDI_{t-1} + \mathbf{0.0216} \ln FDI_{t-2} + \mathbf{0.5954^{***}} \ln GDP_{t-1} \dots \]
+    \end{block}
+    
+    \vfill
+    \textbf{How to read the math:}
+    \small
+    \begin{itemize}
+        \item \textbf{No asterisks (***) on FDI terms:} The coefficients for 1-year and 2-year lagged FDI (0.0323 and 0.0216) are \textit{not statistically significant}. Injecting FDI today does NOT mathematically guarantee an immediate GDP spike in the short run.
+        \item \textbf{$+0.5954^{***}$ (Autoregressive):} GDP relies heavily on its own internal momentum from the previous year.
+    \end{itemize}
+\end{frame}
+
+% --- Slide 7b: Empirical Evidence II - VAR & The Short-run Disconnect (Graph) ---
+\begin{frame}{Empirical Evidence II: VAR \& The Short-run Disconnect}
+    \framesubtitle{Visualizing Dynamic Interactions (2-year lag)}
+    
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.6\textwidth]{slide_thuyet_trinh.png}
+        \caption{\footnotesize{Impulse Response Functions (IRF) from the VAR Model}}
+    \end{figure}
+    
+    \small
+    \begin{itemize}
+        \item \textbf{Result:} No asterisks on FDI terms; coefficients are statistically insignificant. Injecting FDI today does NOT mathematically guarantee an immediate GDP spike.
+        \item \textbf{Interpretation:} GDP relies heavily on its own internal momentum (coefficient $+0.5954^{***}$).
+    \end{itemize}
+\end{frame}
+
+% --- Slide 8: Empirical Evidence III - NARDL ---
+\begin{frame}{Empirical Evidence III: NARDL \& Asymmetric Trade-offs}
+    \textbf{Context:} The environmental cost of growth (Le et al., 2022).
+    
+    \vspace{0.15cm}
+    \textbf{The Non-linear Equation (Splitting positive \& negative shocks):}
+    \begin{block}{}
+        \vspace{-0.2cm}
+        \[ GDP_t = \dots + \mathbf{0.662^{***}} (EP^+) + \mathbf{0.212^{**}} (EP^-) + \dots \]
+    \end{block}
+    
+    \vfill
+    \textbf{How to read the math:}
+    \small
+    \begin{itemize}
+        \item \textbf{$EP^+$ (Pollution Increases):} A 1\% increase in Environmental Pollution (EP) strongly boosts GDP by \textbf{+0.662\%}.
+        \item \textbf{$EP^-$ (Pollution Decreases):} Efforts to reduce pollution by 1\% only reduce GDP by \textbf{-0.212\%}.
+        \item \textbf{Insight:} This mathematical asymmetry physically maps the "Grow now, clean later" reality. The economic gain of polluting outpaces the economic cost of cleaning up.
+    \end{itemize}
+\end{frame}
+
+% --- Slide 8.5: Synthesis Table (Pros & Cons) ---
+\begin{frame}{Synthesis: A Data-Driven "Balance Sheet"}
+    \framesubtitle{Evaluating FDI Impacts through Econometric Evidence}
+    
+    \begin{table}[]
+        \centering
+        \renewcommand{\arraystretch}{1.6} % Giãn dòng cho bảng dễ đọc
+        \small
+        % Sử dụng m{...} thay vì p{...} để căn giữa theo chiều dọc từng ô
+        \begin{tabular}{|m{3.2cm}|m{6.3cm}|m{2.3cm}|} 
+            \hline
+            \rowcolor{gray!20}
+            \textbf{Impact Area} & \textbf{Econometric Evidence} & \textbf{Verdict} \\ \hline
+            
+            \textbf{Labor Productivity} \newline \textit{(Long-term)} & 
+            \textbf{ARDL Model:} The positive long-run multiplier ($\beta = +0.0846^{***}$) confirms structural capability enhancement. & 
+            \textcolor{green!60!black}{\textbf{PRO}} \\ \hline
+            
+            \textbf{Short-term GDP} \newline \textit{(Immediate shocks)} & 
+            \textbf{VAR Model:} 1-year and 2-year lagged coefficients are statistically insignificant. No immediate growth guarantee. & 
+            \textcolor{orange}{\textbf{LIMITATION}} \\ \hline
+            
+            \textbf{Environmental Cost} \newline \textit{(Sustainability)} & 
+            \textbf{NARDL Model:} Asymmetric magnitude ($+0.662\% > -0.212\%$) maps the severe "Grow now, clean later" trade-off. & 
+            \textcolor{red}{\textbf{CON}} \\ \hline
+        \end{tabular}
+    \end{table}
+    
+    \vspace{0.1cm}
+    \begin{itemize}
+        \item \small \textbf{Key Takeaway:} FDI is not a flawless savior. Its benefits are strictly conditional and come with severe trade-offs.
+    \end{itemize}
+\end{frame}
+
+% --- Slide 9: Conclusion \& Policy Implications ---
+\begin{frame}{Conclusion \& Policy Implications}
+    \textbf{From Econometric Evidence to Policy Action:}
+    
+    \vfill
+    \small 
+    \begin{itemize}
+        \setlength{\itemsep}{10pt} 
+        
+        \item \textbf{No Short-Run "Magic Bullet":} Time-lag models prove FDI is a long-term catalyst. Macroeconomic stability is needed to endure the initial setup phases.
+        
+        \item \textbf{Human Capital as the Absorber:} Bi-directional causality confirms technology spillovers require a skilled workforce. Upskilling is mandatory to maximize benefits.
+        
+        \item \textbf{Shift to "Green \& Quality" FDI:} Asymmetric math exposes the high cost of "grow now, clean later". Policy must pivot to eco-friendly, high-tech projects.
+        
+        \item \textbf{Upgrade Export Structure:} To amplify the GDP impact, Vietnam must shift from low-value goods (agriculture, textiles) to high-value integration (electronics).
+    \end{itemize}
+\end{frame}
+
+% --- Slide 10: References ---
+% --- Slide 13: References ---
+\begin{frame}{References}
+    \footnotesize 
+    \begin{itemize}
+        \setlength{\itemsep}{4pt} % Đã giảm khoảng cách để vừa vặn 6 tài liệu
+        
+        \item General Statistics Office of Vietnam (GSO). (2026). \textit{Socio-economic situation in the fourth quarter and 2025}.
+        
+        \item Asada, H. (2020). Effects of Foreign Direct Investment and Trade on Labor Productivity Growth in Vietnam. \textit{Journal of Risk and Financial Management}, 13(9), 204.
+        
+        \item Hao, Y. (2023). The dynamic relationship between trade openness, foreign direct investment, capital formation, and industrial economic growth in China: new evidence from ARDL bounds testing approach. \textit{Humanities and Social Sciences Communications}, 10(1), 160.
+        
+        \item Le, T. T. H., Nguyen, V. C., \& Phan, T. H. N. (2022). Foreign Direct Investment, Environmental Pollution and Economic Growth—An Insight from Non-Linear ARDL Co-Integration Approach. \textit{Sustainability}, 14(13), 8146.
+        
+        \item Nguyen, Y. H., \& Hung, P. X. (2021). Capital Flows and Economic Growth. Evidence from Vietnam. \textit{Economics \& Law}, 3(2), 53-71.
+        
+        \item Tien, P. C. T., Tung, L. T., \& Nga, N. Τ. Τ. (2025). Relationship among Foreign Direct Investment, Exports, and Gross Domestic Product in Vietnam - A Vector Autoregression Methodology. \textit{Journal of Development and Integration}, (81), 66-75.
+    \end{itemize}
+\end{frame}
+\end{frame}
+% --- Slide 14: Q&A and Thank You ---
+\begin{frame}
+    \begin{center}
+        \vspace{1cm}
+        \Huge \textbf{\textcolor{blue!80!black}{Thank You!}} \\
+        \vspace{0.8cm}
+        
+        \large \textbf{Duc Le, MSc} \\
+        \vspace{0.2cm}
+        \normalsize \textit{Becamex Business School -- Eastern International University} \\
+        \vspace{0.8cm}
+        
+        \Large \textbf{The floor is now open for questions and discussion.}
+    \end{center}
+\end{frame}
+\end{document}
